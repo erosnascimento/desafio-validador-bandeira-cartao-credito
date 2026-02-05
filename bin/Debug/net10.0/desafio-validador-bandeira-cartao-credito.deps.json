@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "desafio-validador-bandeira-cartao-credito/1.0.0": {
+        "runtime": {
+          "desafio-validador-bandeira-cartao-credito.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "desafio-validador-bandeira-cartao-credito/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

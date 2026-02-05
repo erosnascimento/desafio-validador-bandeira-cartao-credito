@@ -1,0 +1,15 @@
+C:\PROJETOS\desafio-validador-bandeira-cartao-credito\bin\Debug\net10.0\desafio-validador-bandeira-cartao-credito.exe
+C:\PROJETOS\desafio-validador-bandeira-cartao-credito\bin\Debug\net10.0\desafio-validador-bandeira-cartao-credito.deps.json
+C:\PROJETOS\desafio-validador-bandeira-cartao-credito\bin\Debug\net10.0\desafio-validador-bandeira-cartao-credito.runtimeconfig.json
+C:\PROJETOS\desafio-validador-bandeira-cartao-credito\bin\Debug\net10.0\desafio-validador-bandeira-cartao-credito.dll
+C:\PROJETOS\desafio-validador-bandeira-cartao-credito\bin\Debug\net10.0\desafio-validador-bandeira-cartao-credito.pdb
+C:\PROJETOS\desafio-validador-bandeira-cartao-credito\obj\Debug\net10.0\desafio-validador-bandeira-cartao-credito.GeneratedMSBuildEditorConfig.editorconfig
+C:\PROJETOS\desafio-validador-bandeira-cartao-credito\obj\Debug\net10.0\desafio-validador-bandeira-cartao-credito.AssemblyInfoInputs.cache
+C:\PROJETOS\desafio-validador-bandeira-cartao-credito\obj\Debug\net10.0\desafio-validador-bandeira-cartao-credito.AssemblyInfo.cs
+C:\PROJETOS\desafio-validador-bandeira-cartao-credito\obj\Debug\net10.0\desafio-validador-bandeira-cartao-credito.csproj.CoreCompileInputs.cache
+C:\PROJETOS\desafio-validador-bandeira-cartao-credito\obj\Debug\net10.0\desafio-validador-bandeira-cartao-credito.sourcelink.json
+C:\PROJETOS\desafio-validador-bandeira-cartao-credito\obj\Debug\net10.0\desafio-validador-bandeira-cartao-credito.dll
+C:\PROJETOS\desafio-validador-bandeira-cartao-credito\obj\Debug\net10.0\refint\desafio-validador-bandeira-cartao-credito.dll
+C:\PROJETOS\desafio-validador-bandeira-cartao-credito\obj\Debug\net10.0\desafio-validador-bandeira-cartao-credito.pdb
+C:\PROJETOS\desafio-validador-bandeira-cartao-credito\obj\Debug\net10.0\desafio-validador-bandeira-cartao-credito.genruntimeconfig.cache
+C:\PROJETOS\desafio-validador-bandeira-cartao-credito\obj\Debug\net10.0\ref\desafio-validador-bandeira-cartao-credito.dll
